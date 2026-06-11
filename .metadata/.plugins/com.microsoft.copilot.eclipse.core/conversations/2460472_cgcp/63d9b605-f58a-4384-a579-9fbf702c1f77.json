@@ -1,0 +1,72 @@
+{
+  "conversationId": "63d9b605-f58a-4384-a579-9fbf702c1f77",
+  "title": "how can i validate my token in postman",
+  "requesterUsername": "2460472_cgcp",
+  "responderUsername": "GitHub Copilot",
+  "turns": [
+    {
+      "message": {
+        "text": "how can i validate my token in postman"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "GPT-5 mini",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "f5feaa2b-8b4d-4c1f-ba8f-384b5f2b6d27",
+      "role": "user",
+      "timestamp": "2026-01-08T17:54:41.787305900Z"
+    },
+    {
+      "reply": {
+        "annotations": [
+          {
+            "id": 0,
+            "start_offset": 23977,
+            "stop_offset": 0,
+            "details": {
+              "ui_type": "Hardcoded Credentials",
+              "description": "Embedding credentials in source code risks unauthorized access",
+              "type": "hardcoded-credentials",
+              "ui_description": "Embedding credentials in source code risks unauthorized access"
+            },
+            "citations": {}
+          }
+        ],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "Oops, your response got filtered.",
+              "code": 0
+            }
+          }
+        ],
+        "editAgentRounds": [
+          {
+            "roundId": 1,
+            "reply": "I\u0027ll show you a few practical ways to validate an access token in Postman (quick checks, automatic decoding/claim checks, and a robust server-side signature check option). I\u0027ll also include short code snippets you can copy into the `Pre-request Script` or `Tests` tab and explain when to use each approach.\n\nChecklist\n- [ ] Confirm whether token is a JWT or opaque token (helps choose method)\n- [ ] Add token to Postman (environment variable + Authorization)\n- [ ] Quick runtime checks (token present + call protected endpoint)\n- [ ] Decode JWT and assert claims in `Tests` (exp, iss, aud, roles)\n- [ ] Introspect opaque tokens via OAuth2 introspection endpoint (if available)\n- [ ] (Optional) Verify signature using server-side tool (Node example)\n\n1) Determine token type\n- If token looks like three dot-separated parts (header.payload.signature) it\u0027s a JWT and you can decode claims client-side.\n- If token is “opaque” (random string), you must use the authorization server’s introspection endpoint or validate by calling a protected endpoint.\n\n2) Add token to Postman and re-use it\n- After you obtain a token (e.g., from a login request), save it in an environment variable in the login request `Tests` tab:\n```javascript\n// Put this in the login response Tests tab\nconst res \u003d pm.response.json();\npm.environment.set(\"access_token\", res.access_token);\npm.environment.set(\"refresh_token\", res.refresh_token || \"\");\n```\n- Use it for requests:\n  - Request → Authorization tab → Type \u003d Bearer Token → Token \u003d `{{access_token}}`\n  - Or add header `Authorization: Bearer {{access_token}}`.\n\n3) Quick runtime / functional validation\n- The simplest: call a protected endpoint with the Authorization header and expect HTTP 200. If the endpoint returns 401/403 then token is invalid/expired/insufficient scope.\n\n4) Decode JWT and validate claims in Postman Tests\n- Use this in the `Tests` tab of any request where you want to check the token:\n```javascript\n// Tests tab: decode token \u0026 run basic checks\nfunction parseJwt(token) {\n  const base64Url \u003d token.split(\u0027.\u0027)[1];\n  const base64 \u003d base64Url.replace(/-/g, \u0027+\u0027).replace(/_/g, \u0027/\u0027);\n  const jsonPayload \u003d decodeURIComponent(atob(base64).split(\u0027\u0027).map(function(c) {\n      return \u0027%\u0027 + (\u002700\u0027 + c.charCodeAt(0).toString(16)).slice(-2);\n  }).join(\u0027\u0027));\n  return JSON.parse(jsonPayload);\n}\n\nconst token \u003d pm.environment.get(\"access_token\") || (pm.request.headers.get(\"Authorization\") || \"\").split(\" \")[1];\n",
+            "toolCalls": []
+          }
+        ],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "GPT-5 mini",
+        "billingMultiplier": 0.0
+      },
+      "turnId": "14ac8440-03ff-4bbe-9c37-bb2859388e5c",
+      "role": "copilot",
+      "timestamp": "2026-01-08T17:54:41.841419Z"
+    }
+  ],
+  "creationDate": "2026-01-08T17:54:41.776868700Z",
+  "lastMessageDate": "2026-01-08T17:55:08.370170700Z"
+}

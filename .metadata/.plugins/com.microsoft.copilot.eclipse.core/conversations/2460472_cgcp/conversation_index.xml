@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?><user username="2460472_cgcp">
+    <conversations>
+        <conversation conversationId="4ced1acb-19bb-41bc-8f6a-5827786a4301" creationDate="2026-01-07T17:29:23.056952200Z" lastMessageDate="2026-01-07T17:29:26.044589400Z" title="check the terminal of APiGateway-Service-Applicati..."/>
+        <conversation conversationId="6ff96d21-1f02-4720-a8e1-a5c74bf251c4" creationDate="2026-01-08T16:31:20.135897800Z" lastMessageDate="2026-01-08T17:32:23.850550400Z" title="Understanding Authentication Service and JWT Flow"/>
+        <conversation conversationId="63d9b605-f58a-4384-a579-9fbf702c1f77" creationDate="2026-01-08T17:54:41.776868700Z" lastMessageDate="2026-01-08T17:55:08.370170700Z" title="how can i validate my token in postman"/>
+        <conversation conversationId="583cf106-500f-40d3-959b-f1cc43b9298d" creationDate="2026-01-09T09:47:02.974227800Z" lastMessageDate="2026-01-09T09:47:32.597276900Z" title="Project Services JSON Generation"/>
+        <conversation conversationId="555c1cf1-ca85-4820-98a1-c098d456f521" creationDate="2026-01-10T12:22:12.252527600Z" lastMessageDate="2026-01-11T06:41:48.153279700Z" title="Implementing Circuit Breaker in Microservices"/>
+        <conversation conversationId="89d02eb5-e814-4c6b-b3e8-386c522ab46b" creationDate="2026-01-11T15:05:01.549274400Z" lastMessageDate="2026-01-11T15:10:16.642742300Z" title="Resolving pom.xml Errors in Eclipse"/>
+        <conversation conversationId="f35ae1d8-6903-48e7-b595-5dafab2229b0" creationDate="2026-01-11T15:16:01.266493300Z" lastMessageDate="2026-01-12T12:05:27.909772500Z" title="Project Overview and Architecture Explanation"/>
+        <conversation conversationId="022502aa-1b4d-4096-9e50-a200dbf831ea" creationDate="2026-01-11T15:45:19.769115500Z" lastMessageDate="2026-01-11T16:29:59.436394700Z" title="Microservices Architecture Overview"/>
+        <conversation conversationId="a5a67a7f-e8a7-4e0c-9990-a12522ca46e1" creationDate="2026-01-11T16:51:17.609339200Z" lastMessageDate="2026-01-11T16:56:51.290462300Z" title="Managing Changes in Delivery Application Service"/>
+        <conversation conversationId="a1640418-639c-426a-b337-082ac755cb42" creationDate="2026-01-11T17:29:19.300176900Z" lastMessageDate="2026-01-11T17:42:16.591669200Z" title="Project Verification and Cleanup"/>
+        <conversation conversationId="98b51ff6-f61b-41f5-a2ee-24cc6c83be7e" creationDate="2026-01-12T04:18:02.821454200Z" lastMessageDate="2026-01-12T04:32:10.179841200Z" title="Explaining AuthenticationFilter and TokenValidationResponse"/>
+        <conversation conversationId="c5b60ed0-5651-44df-b44c-0480887d0e61" creationDate="2026-01-12T04:54:57.721471800Z" lastMessageDate="2026-01-12T04:55:27.649948600Z" title="Understanding Config Classes in Spring Cloud Gateway"/>
+        <conversation conversationId="38759c1b-1e99-4cb8-9c6c-723e89dbcf88" creationDate="2026-01-12T04:57:04.482918900Z" lastMessageDate="2026-01-12T05:03:43.710916700Z" title="Understanding Spring Cloud Gateway Configuration"/>
+        <conversation conversationId="98d44fba-33b8-4401-a38d-3eeedcdf6bff" creationDate="2026-01-12T05:18:56.052151800Z" lastMessageDate="2026-01-20T03:49:52.340945600Z" title="Understanding ResponseEntity in OrderController"/>
+        <conversation conversationId="" creationDate="2026-01-12T12:05:49.925373500Z" lastMessageDate="2026-01-12T12:05:49.935699800Z" title=""/>
+        <conversation conversationId="5c7a2ef9-6ad3-47c1-a305-f30442d862c9" creationDate="2026-01-12T12:06:17.896741100Z" lastMessageDate="2026-01-12T12:07:34.338218200Z" title="Fixing Test Failures in CustomerController"/>
+        <conversation conversationId="8dff38b7-757f-4b7e-bb9d-27d2661f80d8" creationDate="2026-01-28T06:13:39.662602600Z" lastMessageDate="2026-01-28T06:21:37.243283400Z" title="Pushing Project to GitHub Repository"/>
+    </conversations>
+</user>

@@ -1,0 +1,53 @@
+{
+  "conversationId": "4ced1acb-19bb-41bc-8f6a-5827786a4301",
+  "title": "check the terminal of APiGateway-Service-Applicati...",
+  "requesterUsername": "2460472_cgcp",
+  "responderUsername": "GitHub Copilot",
+  "turns": [
+    {
+      "message": {
+        "text": "check the terminal of APiGateway-Service-Application"
+      },
+      "references": [],
+      "ignoredSkills": [],
+      "userLanguage": "en",
+      "source": "panel",
+      "model": "Claude Opus 4.5",
+      "chatMode": "Agent",
+      "customChatModeId": "Agent",
+      "needToolCallConfirmation": true,
+      "turnId": "67f59fa2-bf10-4faf-b460-ab74e6319a57",
+      "role": "user",
+      "timestamp": "2026-01-07T17:29:23.119109700Z"
+    },
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [
+          {
+            "error": {
+              "message": "Oops, the model is not supported. Please try again.",
+              "code": 400
+            }
+          }
+        ],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "modelName": "Claude Opus 4.5",
+        "billingMultiplier": 3.0
+      },
+      "turnId": "64f1672d-3335-412d-8570-0bc4df23b8a3",
+      "role": "copilot",
+      "timestamp": "2026-01-07T17:29:24.941242800Z"
+    }
+  ],
+  "creationDate": "2026-01-07T17:29:23.056952200Z",
+  "lastMessageDate": "2026-01-07T17:29:26.044589400Z"
+}

@@ -1,0 +1,28 @@
+{
+  "conversationId": "",
+  "requesterUsername": "2460472_cgcp",
+  "responderUsername": "GitHub Copilot",
+  "turns": [
+    {
+      "reply": {
+        "annotations": [],
+        "references": [],
+        "hideText": false,
+        "notifications": [],
+        "followups": [],
+        "errorMessages": [],
+        "editAgentRounds": [],
+        "panelMessages": [],
+        "steps": [],
+        "agentMessages": [],
+        "data": {},
+        "billingMultiplier": 0.0
+      },
+      "turnId": "318526cf-7f6b-4188-b9c3-b5c23ba3a326",
+      "role": "copilot",
+      "timestamp": "2026-01-12T12:05:49.935699800Z"
+    }
+  ],
+  "creationDate": "2026-01-12T12:05:49.925373500Z",
+  "lastMessageDate": "2026-01-12T12:05:49.935699800Z"
+}
